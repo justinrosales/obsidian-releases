@@ -39086,5 +39086,12 @@
     "author": "onlymykazari",
     "description": "Markdown-backed kanban boards with two-way Nextcloud Deck sync. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "onlymykazari/obsidian-nextcloud-deck"
+  },
+  {
+      "id": "horizontal-swipe-gestures",
+      "name": "Horizontal Swipe Gestures",
+      "author": "Justin Rosales",
+      "description": "Two-finger trackpad swipes mapped to any command.",
+      "repo": "justinrosales/obsidian-swipe-gestures"
   }
 ]
